@@ -1,0 +1,13 @@
+{
+  "collection": "notes",
+  "records": [
+    {
+      "id": "demo-note",
+      "title": "Checking a quadratic solution",
+      "folder": "Academics/Worked examples",
+      "tags": "maths, algebra",
+      "body": "## Check\n\nSubstitute each candidate into the original equation.\n\n## Retrieval prompt\n\nWhen can rearranging introduce extraneous solutions?",
+      "updated": "2026-12-01"
+    }
+  ]
+}

@@ -12,3 +12,11 @@ env/
 
 # PyCharm settings
 .idea/
+
+# Personal photos and screenshots
+photos/
+screenshots/
+*.jpg
+*.jpeg
+*.png
+*.heic
