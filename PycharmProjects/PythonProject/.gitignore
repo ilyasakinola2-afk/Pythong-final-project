@@ -20,5 +20,7 @@ screenshots/
 *.jpeg
 *.png
 *.heic
+*.csv
 /Waypoint-Windows/
 /Waypoint-Windows.zip
+/original-151-pokemon.csv
